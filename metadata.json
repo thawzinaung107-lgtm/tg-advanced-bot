@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Bot & Supplier API Admin Panel",
+  "description": "High-density admin control panel for Telegram selling bots, broadcaster cluster (up to 10 bots), multi-supplier API integrations with product code auto-generation, manual delivery workflows, AI content studio, and dual Gemini/OpenAI backend engines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
